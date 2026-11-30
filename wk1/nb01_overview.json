@@ -1,0 +1,16 @@
+{
+  "name": "nb01_overview",
+  "claim": "와인 데이터의 성분 분포와 품종별 평균, 예시 월간 사용량을 네 패널로 요약했다.",
+  "note": "",
+  "created_at": "2026-10-11T19:35:37",
+  "seed": 42,
+  "python": "3.14.7",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.4",
+  "matplotlib": "3.11.2",
+  "git": null,
+  "data_hash": null,
+  "files": [
+    "nb01_overview.png"
+  ]
+}

@@ -1,0 +1,7 @@
+numpy
+pandas
+ipykernel
+matplotlib
+sklearn
+seaborn
+vizlab
